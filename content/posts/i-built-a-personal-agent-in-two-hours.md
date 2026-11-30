@@ -1,7 +1,7 @@
 +++
 draft = false
 date = 2026-11-30T12:00:00-08:00
-title = "I Built a Personal Agent in Two Hours. Then I Realized It's Probably Not That Useful"
+title = "I Built an Agent in Two Hours. It Wasn't That Useful"
 description = "Over Thanksgiving I built a voice agent modeled on the AI orbs from Age of Ultron. It took two hours. Figuring out whether it should exist took longer."
 slug = "i-built-a-personal-agent-in-two-hours"
 authors = ["Darragh Mahns"]
