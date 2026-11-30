@@ -22,13 +22,15 @@ The short version: I sit with the people doing the actual work, figure out what 
 
 I still write code, still own reliability when something breaks at 4pm on a Friday, and still translate between "what the model can do" and "what this business will trust."
 
-## Now
+## Experience
+
+### Now
 
 **Forward Deployed Engineer** at [Lattice Partners](https://www.linkedin.com/company/lattice-partners)
 
 Building and deploying AI agents for clients who need outcomes without hiring a full engineering bench. Based in Missoula; work is remote-first with on-site time when it helps.
 
-## Earlier
+### Earlier
 
 **Software Engineer Intern** at Keck Medicine of USC *(Jan 2025 to May 2026)*
 

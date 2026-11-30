@@ -4,3 +4,8 @@
 
 [build.environment]
   HUGO_VERSION = "0.157.0"
+
+[[redirects]]
+  from = "/experience"
+  to = "/about/#experience"
+  status = 301
